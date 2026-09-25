@@ -49,3 +49,86 @@
     /* Elevation */
     --shadow-1: 0.35rem 0.4rem 0 rgb(25 25 25 / 0.14);
 }
+
+
+/* =========================================
+   GLOBAL
+   ========================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-wrap: break-word;
+    background: radial-gradient( rgb(25 25 25 / 0.035) 0.7px, transparent 0.7px), var(--color-bg);
+    background-size: 7px 7px;
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    line-height: 1.55;
+}
+
+.container {
+    width: min( calc(100% - 2rem), var(--content-width));
+    margin-inline: auto;
+}
+
+p {
+    max-width: var(--measure);
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-display);
+    line-height: 1.05;
+}
+
+h2 {
+    font-size: var(--text-heading);
+}
+
+h3 {
+    font-size: 1.4rem;
+}
+
+a {
+    color: var(--color-action);
+    text-decoration-thickness: 0.1em;
+    text-underline-offset: 0.2em;
+}
+
+a:hover {
+    text-decoration-thickness: 0.2em;
+}
+
+a:focus-visible {
+    outline: 3px dashed var(--color-focus);
+    outline-offset: 4px;
+}
+
+.label,
+.metadata,
+.eyebrow {
+    font-family: var(--font-mono);
+    font-size: var(--text-small);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.label,
+.eyebrow {
+    color: var(--color-action);
+}
+
+.metadata {
+    color: var(--color-muted);
+}
+
+.scribble {
+    display: inline-block;
+    color: var(--color-action);
+    font-family: var(--font-mono);
+    transform: rotate(-2deg);
+}
