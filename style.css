@@ -132,3 +132,32 @@ a:focus-visible {
     font-family: var(--font-mono);
     transform: rotate(-2deg);
 }
+
+
+/* =========================================
+   HEADER
+   ========================================= */
+
+.site-header {
+    padding-top: var(--space-4);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.hero {
+    display: grid;
+    gap: var(--space-4);
+    min-height: 24rem;
+    align-items: center;
+}
+
+.hero-copy h1 {
+    margin: var(--space-2) 0 var(--space-3);
+    font-size: var(--text-display);
+    letter-spacing: -0.055em;
+    line-height: 0.76;
+}
+
+.tagline {
+    font-family: var(--font-mono);
+    font-size: var(--text-large);
+}
