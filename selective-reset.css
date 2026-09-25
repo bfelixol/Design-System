@@ -1,4 +1,5 @@
-/* 1. Use a more-intuitive box-sizing model */
+/* Keep padding and borders inside an element's declared size.
+   This makes component sizing and responsive layouts easier to predict. */
 
 *,
 *::before,
@@ -7,30 +8,17 @@
 }
 
 
-/* 2. Remove default margin */
-
-*:not(dialog) {
-    margin: 0;
-}
-
-
-/* 3. Enable keyword animations */
-
-@media (prefers-reduced-motion: no-preference) {
-    html {
-        interpolate-size: allow-keywords;
-    }
-}
+/* Remove the browser's default body margin so page spacing
+   is controlled by the design system. */
 
 body {
-    /* 4. Increase line-height */
+    margin: 0;
     line-height: 1.5;
-    /* 5. Improve text rendering */
-    -webkit-font-smoothing: antialiased;
 }
 
 
-/* 6. Improve media defaults */
+/* Prevent images and other media from overflowing their containers
+   on smaller screens. */
 
 img,
 picture,
@@ -42,7 +30,7 @@ svg {
 }
 
 
-/* 7. Inherit fonts for form controls */
+/* Make form controls use the same typography as the rest of the site. */
 
 input,
 button,
@@ -52,7 +40,7 @@ select {
 }
 
 
-/* 8. Avoid text overflows */
+/* Prevent long words or text from causing horizontal overflow. */
 
 p,
 h1,
@@ -65,27 +53,12 @@ h6 {
 }
 
 
-/* 9. Improve line wrapping */
-
-p {
-    text-wrap: pretty;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-    text-wrap: balance;
-}
-
-
 /*
-  10. Create a root stacking context
-*/
+   Intentionally omitted:
+   I did not remove margins from every element because useful browser
+   spacing for headings, paragraphs, lists, and form elements is preserved
+   unless a component needs its own spacing.
 
-#root,
-#__next {
-    isolation: isolate;
-}
+   I also omitted animation and root stacking-context rules because the
+   current Afterhours specimen does not need them.
+*/
